@@ -1,0 +1,5 @@
+---
+- name: Create text file with specified content
+  darkosul18.yandex_cloud_elk.my_own_module:
+    path: "{{ my_own_file_path }}"
+    content: "{{ my_own_file_content }}"

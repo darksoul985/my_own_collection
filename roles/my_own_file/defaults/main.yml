@@ -1,0 +1,4 @@
+---
+# Default variables for my_own_file role
+my_own_file_path: "/tmp/my_ansible_file.txt"
+my_own_file_content: "Hello, from my Ansible role!"

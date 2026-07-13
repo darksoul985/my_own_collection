@@ -1,0 +1,5 @@
+---
+- name: Create text file using my_own_file role
+  hosts: localhost
+  roles:
+    - my_own_file
